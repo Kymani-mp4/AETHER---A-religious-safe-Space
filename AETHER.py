@@ -20,8 +20,6 @@ while True:
         print("6. Tutorials for Hinduism")
         print("HELP for help and info")
         sub_choice = input("Enter choice number: ").strip()
-    else:
-        print("Unknown Religion or not Supported.")
 
         if sub_choice == "1":
             print("Count the beads by typing the bead you are on. this program will use any chant You put in!")
