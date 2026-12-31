@@ -1,7 +1,10 @@
+#religion definitions-----------------------------------------------
+def christianity_menu():
+    print("Christianity Chosen! pick what you want by typing the numbers!")
 import time
-#MADE BY KYMANI LC HARGERS @_.dovesecret._ ON TIKTOK AND Kymani-mp4 on GITHUB!
+
 while True:
-    print("Hello, Welcome to Digital Prayers ALPHA 0.1.1")
+    print("Hello, Welcome to Digital Prayers ALPHA 0.1.3")
     time.sleep(0.5)
 
     choice = input("Type your religion: ").strip().lower()
@@ -18,7 +21,6 @@ while True:
         print("4. Digital Temple")
         print("5. Chatrooms doesnt work WIP")
         print("6. Tutorials for Hinduism")
-        print("HELP for help and info")
         sub_choice = input("Enter choice number: ").strip()
 
         if sub_choice == "1":
@@ -175,9 +177,184 @@ while True:
 
             else:
                 print("Pick 1, 2, or 3 next time!")
+#CHRISTIANITY==========================
+    elif "christ" in choice:
+        christianity_menu()
+        print("1. Orthodox")
+        print("2. Catholic")
+        print("3. Protestant")
+        print("If your Denomination isn't here, ask me or click the closest one!")
+        uwu_choice = input("Choose your Denomination!: ").strip()
+        #making the other two options later only orthodox is here rn
+        
+        if uwu_choice == "1":
+            time.sleep(0.5)
+            print("Orthodoxy chosen! Christos Anesti!")
+            print("1. Prayer Rope")
+            print("2. Holy Bible")
+            print("3. Tutorial")
+            print("4. Chatrooms dont work WIP")
+            print("5. Resources")
+            menu_choice = input("Choose whatchu want! ").strip()
+
+            if menu_choice == "1":
+                print("Count the ropes by counting what rope you are on!!")
+                chant = input("Type your Prayer!: ").strip()
+                bead = 0
+
+                print("Type the bead number you are on (1-500), or type 'done' to stop. (You can stop at any rope i think, 500 is just the biggest ones)")
+
+                while bead <= 500:
+                    entry = input("Bead #: ").strip().lower()
+                    if entry == "done":
+                        break
+                    if entry.isdigit():
+                        bead = int(entry)
+                        print(f"Bead {bead}/500: {chant}")
+                    else:
+                        print("Please type a number (or 'done').")
+
+                if bead >= 500:
+                    print("Prayer complete! 500 ropes done.")
+
+            elif menu_choice == "2":
+                print("Hii! i couldnt put the entire bible in this script sadly.. so heres how! and some links: 1. Go to your local church and ask 2. download the Bible app in google Play (or app store) 3. orthodoxbibleonline.com")
+            
+            elif menu_choice == "5":
+                print("=== ORTHODOX CHRISTIAN RESOURCES (MOSTLY FREE) ===")
+                time.sleep(0.2)
+                print("Orthodox Church in America (OCA): https://www.oca.org (Feasts, lives of saints, daily readings, and parish directory.)")
+                time.sleep(0.3)
+                print("GoArch (Greek Orthodox Archdiocese): https://www.goarch.org (Liturgical texts, prayer guides, and calendar info.)")
+                time.sleep(0.3)
+                print("Ancient Faith Ministries: https://www.ancientfaith.com (Podcasts, articles, and daily devotionals.)")
+                time.sleep(0.3)
+                print("Orthodox Wiki: https://orthodoxwiki.org (Community reference for terms, history, and traditions.)")
+                time.sleep(0.3)
+                print("Note: If any link is down or outdated, check your local parish or flag it in the HELP page.")
+
+
+            elif menu_choice == "3":
+                print("Hello, pick the Tutorial and/or Thing you wanna learn.")
+                print("1. Trinity")
+                print("2. Prayers (with How to Pray!)")
+                print("3. The 7 Deadly Sins & the 7 Heavenly Virtues.")
+                print("4. The Holidays.")
+                tutorial_choice = input("Pick a number: ").strip()
+
+                if tutorial_choice == "1":
+                    print("Unlike what some may think, Christianity is a Monotheistic Religion.")
+                    time.sleep(0.5)
+                    print("There are 3 Parts to the trinity, the Father, the Son, and the Holy Spirit.")
+                    time.sleep(0.2)
+                    print("They are all the same God, in three distinct Persons.")
+
+                elif tutorial_choice == "2":
+                    print("=== HOW TO PRAY (GENERAL BASICS) ===")
+                    print("1. Find a quiet spot (standing, sitting, or kneeling — Orthodox tradition often stands facing east).")
+                    print("2. Many Orthodox Christians begin with the Sign of the Cross (right hand: forehead, chest, right shoulder, left shoulder).")
+                    print("3. Speak slowly and sincerely — you can read a written prayer, repeat a short one like the Jesus Prayer, or just talk honestly from the heart.")
+                    print("4. End with 'Amen' (meaning 'so be it' / 'truly').")
+                    print("====================================")
+                    time.sleep(0.5)
+
+                    print("The Lord's Prayer (Our Father): Model prayer Jesus taught for worship, daily provision, forgiveness, and protection")
+                    time.sleep(0.1)
+                    print("Hail Mary: Catholic/Marian prayer asking Mary to intercede with God now and at death")
+                    time.sleep(0.1)
+                    print("Glory Be (Doxology): Short praise honoring the Trinity (Father, Son, and Holy Spirit)")
+                    time.sleep(0.1)
+                    print("Apostles' Creed: Statement of core Christian beliefs, often prayed as a confession of faith")
+                    time.sleep(0.1)
+                    print("Nicene Creed: Expanded liturgical confession of faith used in major services")
+                    time.sleep(0.1)
+                    print("Act of Contrition: Prayer of sorrow for sin and resolve to amend one's life")
+                    time.sleep(0.1)
+                    print("Serenity Prayer: Request for acceptance of what cannot be changed, courage to act, and wisdom to tell them apart")
+                    time.sleep(0.1)
+                    print("Jesus Prayer: Short Orthodox/contemplative plea for mercy ('Lord Jesus Christ, have mercy on me')")
+                    time.sleep(0.1)
+                    print("Grace / Mealtime Blessing: Thanksgiving for food and fellowship before or after eating")
+                    time.sleep(0.1)
+                    print("Examen: Reflective evening review of where God was present in your day")
+                    time.sleep(0.1)
+                    print("Lectio Divina: Meditative scripture reading for listening, reflection, response, and rest")
+                    time.sleep(0.1)
+                    print("Compline / Night Prayer: End-of-day liturgy for peace, confession, and safe sleep")
+                    time.sleep(0.1)
+                    print("Litany: Call-and-response petition for mercy, guidance, healing, or the church")
+                    time.sleep(0.1)
+                    print("Lament: Raw, honest crying out to God in grief, injustice, or confusion")
+                    time.sleep(0.1)
+                    print("Intercessory Prayer: Pleading on behalf of other people, communities, or leaders")
+                    time.sleep(0.1)
+                    print("Angelus: Traditional devotion recalling the Annunciation and Incarnation")
+                    time.sleep(0.1)
+                    print("Regina Caeli: Easter-season Marian prayer of joy for the Resurrection")
+                    time.sleep(0.1)
+                    print("Memorare: Urgent plea to Mary for protection and patronage")
+                    time.sleep(0.1)
+                    print("Magnificat: Canticle of praise thanking God for lifting the humble")
+                    time.sleep(0.1)
+                    print("Nunc Dimittis: Song of peace and readiness to depart in faith")
+                    time.sleep(0.1)
+                    print("Te Deum: Ancient hymn of praise and thanksgiving")
+                    time.sleep(0.1)
+                    print("Kyrie Eleison: Short cry for mercy ('Lord, have mercy')")
+                    time.sleep(0.1)
+                    print("Trisagion: Thrice-holy chant praising God's holiness and mercy")
+                    time.sleep(0.1)
+                    print("Collect: Concise liturgical prayer gathering the theme of a service")
+                    time.sleep(0.1)
+                    print("Confession of Sin: Admission of wrongdoing and request for pardon")
+                    time.sleep(0.1)
+                    print("Benediction: Blessing sending believers out with grace and peace")
+                    time.sleep(0.1)
+                    print("Breath Prayer: Ultra-short repeating petition synced to inhaling and exhaling")
+                    time.sleep(0.1)
+                    print("Rosary Mysteries: Meditative bead-guided reflection on Christ's life and salvation")
+                    time.sleep(0.1)
+                    print("Stations of the Cross: Devotional walk/meditation through Jesus's Passion")
+                    time.sleep(0.1)
+                    print("Prayer of St. Francis: Request to be an instrument of peace, love, and pardon")
+
+                elif tutorial_choice == "3":
+                    print("The Seven Deadly Sins:")
+                    print("Greed")
+                    print("Pride")
+                    print("Wrath")
+                    print("Sloth")
+                    print("Envy")
+                    print("Lust")
+                    print("Gluttony")
+                    time.sleep(0.5)
+                    print("The Seven Heavenly Virtues:")
+                    print("Charity")
+                    print("Chastity")
+                    print("Kindness")
+                    print("Temperance")
+                    print("Patience")
+                    print("Diligence")
+                    print("Humility")
+
+                elif tutorial_choice == "4":
+                    print("=== MAJOR ORTHODOX CHRISTIAN HOLIDAYS (2027) ===")
+                    print("(Fixed feasts use the Revised Julian calendar; Old Calendar churches celebrate 13 days later.)")
+                    time.sleep(0.2)
+                    print("Theophany / Epiphany: Jan 6, 2027")
+                    print("Presentation of the Lord: Feb 2, 2027")
+                    print("Clean Monday (Great Lent begins): Mar 15, 2027 -CHANGES")
+                    print("Annunciation: Mar 25, 2027")
+                    print("Palm Sunday: Apr 25, 2027 -CHANGES")
+                    print("Great and Holy Friday: Apr 30, 2027 -CHANGES")
+                    print("Pascha (Orthodox Easter): May 2, 2027 -CHANGES")
+                    print("Ascension of the Lord: Jun 10, 2027")
+
 
 # =======================================                           DIGITAL PRAYERS
                               #{ALPHA}
 # Changelog:
 # ALPHA VERSION 0.1, added HINDUISM religion. Wed, Dec 30th. thank you Lord Ganesha for giving me this oppurtunity.. also added Mala! and other things i hope.
-#ALPHA VERSION 0.1.1 Fixed Hinduism bugs.. and finished the hindu section! BTW, the formatting of updates worke like this: 0.0.x is an update to a religion or a minor bug fix or a typo. 0.x.0 is a new religion or Revamp of a religion and x.0.0 is the games RELEASE or a MAJOR update. btw if this game/app ever gets past version 10.9.9 i will reset it to ¹1.0 and 5he number changes based on how many resets there are. and if it ev3r gets past ¹⁰1.0 then the game is probably dead by then or ive gone crazy. im not planning for that unless i get VERY close
+#ALPHA VERSION 0.1.1 Fixed Hinduism bugs.. and finished the hindu section! BTW, the formatting of updates worke like this: 0.0.x is an update to a religion or a minor bug fix or a typo or a denomination to a religion. 0.x.0 is a new religion or Revamp of a religion and x.0.0 is the games RELEASE or a MAJOR update. btw if this game/app ever gets past version 10.9.9 i will reset it to ¹1.0 and 5he number changes based on how many resets there are. and if it ever gets past ¹⁰1.0 then the game is probably dead by then or ive gone crazy. im not planning for that unless i get VERY close
+# ALPHA VERSION 0.1.2 Added ORTHODOXY! and also for the rest of this codes history, there will be definitions in the codes 
+# ALPHA VERSION 0.1.3 fixed literally one (yes one) typo
