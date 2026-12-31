@@ -2,7 +2,7 @@
 def christianity_menu():
     print("Christianity Chosen! pick what you want by typing the numbers!")
 import time
-
+#made by kymani-mp4 on PO- i mean github..
 while True:
     print("Hello, Welcome to Digital Prayers ALPHA 0.1.3")
     time.sleep(0.5)
@@ -64,9 +64,9 @@ while True:
             print("Vasant Panchami: Feb 11, 2027 -CHANGES")
             print("Maha Shivaratri: Mar 6, 2027 -CHANGES")
             print("Holika Dahan: Mar 21, 2027 -CHANGES")
-            print("Holi: Mar 22, 2027 -CHANGES")
+            print("Holi: Mar 22, 2027 -CHANGES")#hehe67
             print("Ugadi / Gudi Padwa / Chaitra Navratri begins: Apr 7, 2027 -CHANGES")
-            print("Vaisakhi / Solar New Year: Apr 14, 2027 -CHANGES")
+            print("Vaisakhi / Solar New Year: Apr 14, 2027 -CHANGES") #hehe 69
             print("Rama Navami: Apr 15, 2027 -CHANGES")
             print("Akshaya Tritiya: May 9, 2027 -CHANGES")
             print("Jagannath Rathyatra: Jul 5, 2027 -CHANGES")
@@ -186,7 +186,6 @@ while True:
         print("If your Denomination isn't here, ask me or click the closest one!")
         uwu_choice = input("Choose your Denomination!: ").strip()
         #making the other two options later only orthodox is here rn
-        
         if uwu_choice == "1":
             time.sleep(0.5)
             print("Orthodoxy chosen! Christos Anesti!")
@@ -197,14 +196,14 @@ while True:
             print("5. Resources")
             menu_choice = input("Choose whatchu want! ").strip()
 
-            if menu_choice == "1":
+            if uwu_choice == "1":
                 print("Count the ropes by counting what rope you are on!!")
                 chant = input("Type your Prayer!: ").strip()
                 bead = 0
 
                 print("Type the bead number you are on (1-500), or type 'done' to stop. (You can stop at any rope i think, 500 is just the biggest ones)")
 
-                while bead <= 500:
+                while bead < 500:
                     entry = input("Bead #: ").strip().lower()
                     if entry == "done":
                         break
@@ -232,6 +231,8 @@ while True:
                 print("Orthodox Wiki: https://orthodoxwiki.org (Community reference for terms, history, and traditions.)")
                 time.sleep(0.3)
                 print("Note: If any link is down or outdated, check your local parish or flag it in the HELP page.")
+            elif menu_choice == "4":
+                print("uu doesnt work rn in python sorry!")
 
 
             elif menu_choice == "3":
